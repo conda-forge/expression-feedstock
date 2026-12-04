@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: expression
-  version: "6.0.1"
+  version: "7.0.0"
   python_min: "3.12"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 8916493f6e6392a413f13096af2099ec43f8e433022f19862788f61b708b1435
+  sha256: 5c0876e786a87d79af6aebf8409f52c1f74b3821acedfd64f2329e623b621e02
 
 build:
   number: 0
